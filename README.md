@@ -1,16 +1,23 @@
-Counter App
-A simple counter application developed to practice Android development using modern tools and architecture.
+# Counter App
 
-Features
-Increment the counter
+A simple Android counter application built to practice modern Android development concepts.
 
-Decrement the counter
+## Features
 
-Reset the counter to zero
+| Action | Description |
+| --- | --- |
+| **Increment** | Increases the counter by 1 |
+| **Decrement** | Decreases the counter by 1 |
+| **Reset** | Sets the counter back to 0 |
 
-Tech Stack
-Kotlin
+## Tech Stack
 
-Jetpack Compose
+- **Language:** Kotlin
+- **UI:** Jetpack Compose
+- **Architecture:** MVVM
 
-MVVM Architecture
+## Getting Started
+
+1. Clone this repository
+2. Open the project in Android Studio
+3. Build and run the app on an emulator or device
